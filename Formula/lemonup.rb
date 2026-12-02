@@ -1,18 +1,18 @@
 class Lemonup < Formula
   desc "Cross-platform TUI World of Warcraft addon manager"
   homepage "https://github.com/archcorsair/lemonup"
-  version "2.9.2"
+  version "2.10.0"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
     url "https://github.com/archcorsair/lemonup/releases/download/v#{version}/lemonup-macos-arm64"
-    sha256 "967c509e49430618a969626d6a035a9c8290b16eb5d3bc78dd91a4223a229a69"
+    sha256 "b85b91a07f5d0a9864ca5a503496d7bca1666bd126156ada4e42eef0587a4c83"
   elsif OS.mac? && Hardware::CPU.intel?
     url "https://github.com/archcorsair/lemonup/releases/download/v#{version}/lemonup-macos-x64"
-    sha256 "c80f03a342ed552e0bd64495995ebb37a63ee607c21a755132b668de6f09add5"
+    sha256 "c8fb4cb25a7bf3a3e04d9e58e5ccbcc7c71d4504a8a953128407240766693515"
   elsif OS.linux?
     url "https://github.com/archcorsair/lemonup/releases/download/v#{version}/lemonup-linux-x64"
-    sha256 "2508b2333d3b29b0b718e308b20b0f70e7539a272ae9ec06d5f7454b9dce9077"
+    sha256 "9270b50039e253639895f0922cdc9ce7033317b3685fd270fa9d6448078f8ebc"
   end
 
   def install
